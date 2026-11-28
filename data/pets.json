@@ -1300,7 +1300,7 @@
       "age": "Puppy",
       "sex": "Male",
       "size": "Med. 26-60 Lbs (12-27 Kg)",
-      "url": "https://www.adoptapet.com/pet/49678405-manhattan-new-york-boxer-mix",
+      "url": "https://www.adoptapet.com/pet/49678405-manhattan-new-york-boxer-hound-unknown-type-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1344440856",
       "photos": [
         {
@@ -1548,7 +1548,7 @@
       "age": "Adult",
       "sex": "Female",
       "size": "Med. 26-60 Lbs (12-27 Kg)",
-      "url": "https://www.adoptapet.com/pet/49436168-manhattan-new-york-english-pointer-mix",
+      "url": "https://www.adoptapet.com/pet/49436168-manhattan-new-york-english-pointer-hound-unknown-type-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1339024782",
       "photos": [
         {
@@ -2418,5 +2418,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-28T11:09:06Z"
+  "updatedAt": "2026-11-28T23:09:19Z"
 }
