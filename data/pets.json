@@ -2205,7 +2205,7 @@
       "age": "Puppy",
       "sex": "Male",
       "size": "Small 25 Lbs (11 Kg) Or Less",
-      "url": "https://www.adoptapet.com/pet/50175421-manhattan-new-york-terrier-unknown-type-small-mix",
+      "url": "https://www.adoptapet.com/pet/50175421-manhattan-new-york-terrier-unknown-type-small-chihuahua-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1355926120",
       "photos": [
         {
@@ -2918,7 +2918,7 @@
       "age": "Young",
       "sex": "Female",
       "size": "Small 25 Lbs (11 Kg) Or Less",
-      "url": "https://www.adoptapet.com/pet/49857608-manhattan-new-york-chihuahua-terrier-unknown-type-medium-mix",
+      "url": "https://www.adoptapet.com/pet/49857608-manhattan-new-york-chihuahua-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1348751896",
       "photos": [
         {
@@ -3478,7 +3478,7 @@
       "age": "Young",
       "sex": "Female",
       "size": "Small 25 Lbs (11 Kg) Or Less",
-      "url": "https://www.adoptapet.com/pet/49530590-manhattan-new-york-chihuahua-jack-russell-terrier-mix",
+      "url": "https://www.adoptapet.com/pet/49530590-manhattan-new-york-chihuahua-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1341089373",
       "photos": [
         {
@@ -3534,7 +3534,7 @@
       "age": "Puppy",
       "sex": "Male",
       "size": "Med. 26-60 Lbs (12-27 Kg)",
-      "url": "https://www.adoptapet.com/pet/49530589-manhattan-new-york-hound-unknown-type-mix",
+      "url": "https://www.adoptapet.com/pet/49530589-manhattan-new-york-hound-unknown-type-labrador-retriever-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1341089364",
       "photos": [
         {
@@ -3660,7 +3660,7 @@
       "age": "Young",
       "sex": "Female",
       "size": "Med. 26-60 Lbs (12-27 Kg)",
-      "url": "https://www.adoptapet.com/pet/49436167-manhattan-new-york-australian-shepherd-mix",
+      "url": "https://www.adoptapet.com/pet/49436167-manhattan-new-york-australian-shepherd-border-collie-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1339024755",
       "photos": [
         {
@@ -4330,5 +4330,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T11:10:41Z"
+  "updatedAt": "2026-12-11T23:10:53Z"
 }
