@@ -2304,7 +2304,7 @@
       "age": "Puppy",
       "sex": "Female",
       "size": "Med. 26-60 Lbs (12-27 Kg)",
-      "url": "https://www.adoptapet.com/pet/50175417-manhattan-new-york-border-collie-mix",
+      "url": "https://www.adoptapet.com/pet/50175417-manhattan-new-york-border-collie-terrier-unknown-type-medium-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1355926066",
       "photos": [
         {
@@ -3722,7 +3722,7 @@
       "age": "Adult",
       "sex": "Male",
       "size": "Small 25 Lbs (11 Kg) Or Less",
-      "url": "https://www.adoptapet.com/pet/48897452-manhattan-new-york-jack-russell-terrier-mix",
+      "url": "https://www.adoptapet.com/pet/48897452-manhattan-new-york-jack-russell-terrier-chihuahua-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1325626037",
       "photos": [
         {
@@ -4086,5 +4086,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-15T11:11:18Z"
+  "updatedAt": "2026-12-15T23:10:23Z"
 }
