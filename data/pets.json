@@ -2556,7 +2556,7 @@
       "age": "Adult",
       "sex": "Female",
       "size": "Large 61-100 Lbs (28-45 Kg)",
-      "url": "https://www.adoptapet.com/pet/49857605-manhattan-new-york-retriever-unknown-type-collie-mix",
+      "url": "https://www.adoptapet.com/pet/49857605-manhattan-new-york-retriever-unknown-type-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1348751878",
       "photos": [
         {
@@ -3656,5 +3656,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-21T11:08:29Z"
+  "updatedAt": "2026-12-21T23:08:32Z"
 }
