@@ -1805,7 +1805,7 @@
       "age": null,
       "sex": "Male",
       "size": null,
-      "url": "https://www.adoptapet.com/pet/50175419-manhattan-new-york-terrier-unknown-type-medium-labrador-retriever-mix",
+      "url": "https://www.adoptapet.com/pet/50175419-manhattan-new-york-terrier-unknown-type-medium-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1355926102",
       "photos": [
         {
@@ -2210,7 +2210,7 @@
       "age": "Young",
       "sex": "Female",
       "size": "Small 25 Lbs (11 Kg) Or Less",
-      "url": "https://www.adoptapet.com/pet/49857610-manhattan-new-york-chihuahua-mix",
+      "url": "https://www.adoptapet.com/pet/49857610-manhattan-new-york-chihuahua-jack-russell-terrier-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1348751914",
       "photos": [
         {
@@ -3282,7 +3282,7 @@
       "age": "Young",
       "sex": "Female",
       "size": "Med. 26-60 Lbs (12-27 Kg)",
-      "url": "https://www.adoptapet.com/pet/47939718-manhattan-cattle-dog-mix",
+      "url": "https://www.adoptapet.com/pet/47939718-manhattan-new-york-cattle-dog-australian-shepherd-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1303753683",
       "photos": [
         {
@@ -3406,5 +3406,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23T11:08:38Z"
+  "updatedAt": "2026-12-23T23:08:33Z"
 }
