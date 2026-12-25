@@ -1893,7 +1893,7 @@
       "age": "Puppy",
       "sex": "Male",
       "size": "Med. 26-60 Lbs (12-27 Kg)",
-      "url": "https://www.adoptapet.com/pet/49866711-manhattan-new-york-shepherd-unknown-type-labrador-retriever-mix",
+      "url": "https://www.adoptapet.com/pet/49866711-manhattan-new-york-shepherd-unknown-type-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1348954625",
       "photos": [
         {
@@ -2095,7 +2095,7 @@
       "age": "Young",
       "sex": "Male",
       "size": "Small 25 Lbs (11 Kg) Or Less",
-      "url": "https://www.adoptapet.com/pet/49814160-manhattan-new-york-chihuahua-mix",
+      "url": "https://www.adoptapet.com/pet/49814160-manhattan-new-york-chihuahua-dachshund-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1347773483",
       "photos": [
         {
@@ -2431,7 +2431,7 @@
       "age": "Puppy",
       "sex": "Female",
       "size": "Med. 26-60 Lbs (12-27 Kg)",
-      "url": "https://www.adoptapet.com/pet/49650697-manhattan-new-york-terrier-unknown-type-medium-shepherd-unknown-type-mix",
+      "url": "https://www.adoptapet.com/pet/49650697-manhattan-new-york-terrier-unknown-type-medium-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1343816177",
       "photos": [
         {
@@ -3157,5 +3157,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-25T11:09:05Z"
+  "updatedAt": "2026-12-25T23:08:57Z"
 }
