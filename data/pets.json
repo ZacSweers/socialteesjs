@@ -855,7 +855,7 @@
       "age": "Puppy",
       "sex": "Female",
       "size": "Med. 26-60 Lbs (12-27 Kg)",
-      "url": "https://www.adoptapet.com/pet/50184130-manhattan-new-york-spitz-unknown-type-medium-mix",
+      "url": "https://www.adoptapet.com/pet/50184130-manhattan-new-york-spitz-unknown-type-medium-collie-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1356139714",
       "photos": [
         {
@@ -1005,7 +1005,7 @@
       "age": "Adult",
       "sex": "Female",
       "size": "Small 25 Lbs (11 Kg) Or Less",
-      "url": "https://www.adoptapet.com/pet/50184125-manhattan-new-york-chihuahua-dachshund-mix",
+      "url": "https://www.adoptapet.com/pet/50184125-manhattan-new-york-chihuahua-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1356139669",
       "photos": [
         {
@@ -1155,7 +1155,7 @@
       "age": "Adult",
       "sex": "Female",
       "size": "Med. 26-60 Lbs (12-27 Kg)",
-      "url": "https://www.adoptapet.com/pet/50184122-manhattan-new-york-labrador-retriever-mix",
+      "url": "https://www.adoptapet.com/pet/50184122-manhattan-new-york-labrador-retriever-collie-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1356139642",
       "photos": [
         {
@@ -1405,7 +1405,7 @@
       "age": "Young",
       "sex": "Female",
       "size": "Small 25 Lbs (11 Kg) Or Less",
-      "url": "https://www.adoptapet.com/pet/50184108-manhattan-new-york-chihuahua-jack-russell-terrier-mix",
+      "url": "https://www.adoptapet.com/pet/50184108-manhattan-new-york-chihuahua-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1356139516",
       "photos": [
         {
@@ -1555,7 +1555,7 @@
       "age": "Young",
       "sex": "Female",
       "size": "Small 25 Lbs (11 Kg) Or Less",
-      "url": "https://www.adoptapet.com/pet/50184104-manhattan-new-york-chihuahua-mix",
+      "url": "https://www.adoptapet.com/pet/50184104-manhattan-new-york-chihuahua-dachshund-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1356139480",
       "photos": [
         {
@@ -1707,7 +1707,7 @@
       "age": "Young",
       "sex": "Male",
       "size": "Med. 26-60 Lbs (12-27 Kg)",
-      "url": "https://www.adoptapet.com/pet/49988499-manhattan-new-york-beagle-jack-russell-terrier-mix",
+      "url": "https://www.adoptapet.com/pet/49988499-manhattan-new-york-beagle-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1351559049",
       "photos": [
         {
@@ -1843,7 +1843,7 @@
       "age": "Adult",
       "sex": "Male",
       "size": "Small 25 Lbs (11 Kg) Or Less",
-      "url": "https://www.adoptapet.com/pet/49960285-manhattan-new-york-chihuahua-dachshund-mix",
+      "url": "https://www.adoptapet.com/pet/49960285-manhattan-new-york-chihuahua-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1351028679",
       "photos": [
         {
@@ -3096,7 +3096,7 @@
       "age": "Senior",
       "sex": "Female",
       "size": "Small 25 Lbs (11 Kg) Or Less",
-      "url": "https://www.adoptapet.com/pet/45966336-manhattan-new-york-chihuahua-jack-russell-terrier-mix",
+      "url": "https://www.adoptapet.com/pet/45966336-manhattan-chihuahua-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1257036548",
       "photos": [
         {
@@ -3157,5 +3157,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T23:08:47Z"
+  "updatedAt": "2026-12-27T11:08:57Z"
 }
