@@ -1105,7 +1105,7 @@
       "age": "Adult",
       "sex": "Female",
       "size": "Med. 26-60 Lbs (12-27 Kg)",
-      "url": "https://www.adoptapet.com/pet/50184122-manhattan-new-york-labrador-retriever-mix",
+      "url": "https://www.adoptapet.com/pet/50184122-manhattan-new-york-labrador-retriever-collie-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1356139642",
       "photos": [
         {
@@ -1405,7 +1405,7 @@
       "age": "Senior",
       "sex": "Male",
       "size": "Small 25 Lbs (11 Kg) Or Less",
-      "url": "https://www.adoptapet.com/pet/50184107-manhattan-new-york-jack-russell-terrier-mix",
+      "url": "https://www.adoptapet.com/pet/50184107-manhattan-new-york-jack-russell-terrier-chihuahua-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1356139507",
       "photos": [
         {
@@ -1793,7 +1793,7 @@
       "age": "Adult",
       "sex": "Male",
       "size": "Small 25 Lbs (11 Kg) Or Less",
-      "url": "https://www.adoptapet.com/pet/49960285-manhattan-new-york-chihuahua-mix",
+      "url": "https://www.adoptapet.com/pet/49960285-manhattan-new-york-chihuahua-dachshund-mix",
       "photoUrl": "https://media.adoptapet.com/image/upload/if_fc_gt_0,c_fill,g_face,h_600,w_800/if_else/c_fill,g_auto:classic,h_600,w_800/if_end/f_auto,q_auto/1351028679",
       "photos": [
         {
@@ -3107,5 +3107,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-29T23:09:34Z"
+  "updatedAt": "2026-12-30T11:09:15Z"
 }
